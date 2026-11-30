@@ -2,8 +2,8 @@
 Your project's description...
 
 ## Environments
-- Preview: https://main--{repo}--{owner}.aem.page/
-- Live: https://main--{repo}--{owner}.aem.live/
+- Preview: https://main--rooba-ue-site2--roobalakshmi15.aem.page/
+- Live: https://main--rooba-ue-site2--roobalakshmi15.aem.live/
 
 ## Documentation
 
